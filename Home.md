@@ -1,0 +1,1 @@
+Welcome to the Test-Expression wiki! This command was first explained in an article I wrote for Petri.com which you can read at https://www.petri.com/creating-a-function-to-test-and-compare-powershell-commands. This was before I added features to calculate the median and trimmed values.
